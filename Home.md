@@ -1,1 +1,2 @@
-Welcome to the Codigos-Minisumo-2023 wiki!
+No se porque pero github sigue creando esta página.
+

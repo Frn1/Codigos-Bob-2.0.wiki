@@ -4,7 +4,7 @@ Prefiero utilizar L y R (como en los motores), que vienen del Inglés (_**L**eft
 # Configuración (```src/config.hpp```)
 
 ## Define ```DEBUG```
-Hace que te escriba por serial de cada cambio de motor y del valor de los sensores. Recomiendo comentarlo (```//```) para la competencia porque puede realentizar un poco el programa. El _Baud rate_ del serial esta unas lineas más abajo en el ```constexpr``` de ```DEBUG_BAUD_RATE```
+Hace que te escriba por serial de cada cambio de motor y del valor de los sensores. Recomiendo comentarlo (```//```) para la competencia porque puede realentizar un poco el programa. El _baud rate_ del serial esta unas lineas más abajo en el ```constexpr``` de ```DEBUG_BAUD_RATE```
 ```cpp
 #define DEBUG
 

@@ -59,3 +59,5 @@ $$\frac{1000\text{ ms}}{\text{veces por segundo}}$$
 ```cpp
 constexpr auto PING_INTERVALO = 1000U/25U;
 ```
+
+# Estrategias (```src/estrategias/*/strat.cpp``` y ```src/estrategias/*/strat.hpp```)

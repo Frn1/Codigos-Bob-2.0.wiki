@@ -1,3 +1,6 @@
+# Notas
+Prefiero utilizar L y R, que vienen del Inglés (_**L**eft_ y _**R**ight_), en lugar de I y D (**I**zquierda y **D**erecha) porque me gusta más como se ve. Igualmente si se escribe izquierda o derecha (O izq. o der.) prefiero ponerlo en Español.
+
 # Configuración (```src/config.hpp```)
 
 ## Define ```DEBUG```
